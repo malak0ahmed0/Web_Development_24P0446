@@ -1,0 +1,32 @@
+body{
+    background-color: #f0f2ff;
+    padding: 40px;
+    margin: 0;
+}
+.container{
+    background-color: white;
+    margin: auto;
+    padding: 25px;
+    max-width: 650px;
+}
+#taskInput{
+    padding: 12px;
+    font-size: 15px;
+    width: 70%;
+}
+button{
+    padding: 10px;
+    font-size: 14px;
+}
+#addButton{
+    background-color: rgb(42, 42, 247);
+    color: white;
+}
+li{
+    align-items: center;
+    padding: 15px;
+}
+li button{
+    background-color: azure;
+    color: #888;
+}

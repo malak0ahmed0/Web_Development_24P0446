@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+  }
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f5f3ff;
+color: #2d264b;
+}
+
+.app {
+width: 90%;
+max-width: 900px;
+margin: 0 auto;
+padding: 40px 0;
+}
+
+.app > h1,
+.app > p {
+text-align: center;
+}
+
+.app > h1 {
+color: #6c4ab6;
+margin-bottom: 10px;
+}
+
+.app > p {
+color: #77718b;
+}
+
+.movies {
+margin-top: 30px;
+padding: 25px;
+background-color: white;
+border-radius: 16px;
+box-shadow: 0 4px 15px rgba(80, 50, 130, 0.08);
+}
+
+.movies h2 {
+color: #6c4ab6;
+margin-top: 0;
+}
+
+.add-movie {
+display: flex;
+gap: 10px;
+}
+
+.add-movie input {
+flex: 1;
+min-width: 0;
+padding: 12px;
+border: 1px solid #d6c9f0;
+border-radius: 6px;
+font-size: 15px;
+}
+
+button {
+cursor: pointer;
+font-size: 14px;
+}
+
+.add-movie button {
+padding: 12px 18px;
+background-color: #6c4ab6;
+color: white;
+border: none;
+border-radius: 6px;
+}
+
+.add-movie button:hover {
+background-color: #553594;
+}
+
+.empty-message {
+color: #888;
+text-align: center;
+padding: 25px 0;
+}
+
+.movie-list {
+margin-top: 25px;
+}
+
+.movie-card {
+margin-top: 20px;
+padding: 20px;
+border: 1px solid #e5def5;
+border-radius: 12px;
+background-color: #fcfbff;
+}
+
+.movie-header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 10px;
+margin-bottom: 20px;
+}
+
+.movie-header h3 {
+margin: 0;
+color: #4b347e;
+overflow-wrap: anywhere;
+}
+
+.remove-button {
+padding: 8px 12px;
+background-color: #fff0f0;
+color: #c0392b;
+border: 1px solid #f0caca;
+border-radius: 6px;
+}
+
+.remove-button:hover {
+background-color: #ffe0e0;
+}
+
+.movie-card label {
+display: block;
+margin: 15px 0 8px;
+font-weight: bold;
+color: #51456e;
+}
+
+.movie-card textarea {
+width: 100%;
+min-height: 80px;
+padding: 12px;
+border: 1px solid #d6c9f0;
+border-radius: 6px;
+font-family: Arial, sans-serif;
+font-size: 14px;
+resize: vertical;
+}
+
+.rating {
+display: flex;
+gap: 5px;
+}
+
+.star-button {
+padding: 4px;
+border: none;
+background: transparent;
+font-size: 25px;
+}
+
+.rating-text {
+margin-bottom: 5px;
+color: #6b6080;
+font-size: 14px;
+}
+
+.rating-emojis {
+margin-top: 5px;
+font-size: 20px;
+}
+
+@media (max-width: 600px) {
+.app {
+width: 92%;
+padding: 25px 0;
+}
+
+.movies {
+padding: 18px;
+}
+
+.add-movie {
+flex-direction: column;
+}
+
+.add-movie button {
+width: 100%;
+}
+
+.movie-card {
+padding: 15px;
+}
+}
