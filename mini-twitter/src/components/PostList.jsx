@@ -18,7 +18,7 @@ const PostList = ({
             {posts.map(post => (
 
                 <div
-                    key={post.id}
+                    key={post._id}
                     style={{
                         border: "1px solid #ccc",
                         padding: "10px",
@@ -27,7 +27,7 @@ const PostList = ({
                 >
 
                     <div
-                        onClick={() => onSelectPost(post.id)}
+                        onClick={() => onSelectPost(post._id)}
                         style={{ cursor: "pointer" }}
                     >
 
@@ -38,7 +38,7 @@ const PostList = ({
                     </div>
 
                     <button
-                        onClick={() => onDeletePost(post.id)}
+                        onClick={() => onDeletePost(post._id)}
                     >
                         Delete
                     </button>

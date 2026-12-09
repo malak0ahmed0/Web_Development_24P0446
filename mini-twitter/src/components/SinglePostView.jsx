@@ -29,7 +29,7 @@ const SinglePostView = ({
 
         e.preventDefault();
 
-        await onUpdatePost(post.id, {
+        await onUpdatePost(post._id, {
             name,
             content
         });
